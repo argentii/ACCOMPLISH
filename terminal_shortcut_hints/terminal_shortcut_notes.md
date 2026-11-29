@@ -32,7 +32,10 @@ The command should be:
 /home/YOUR_USER_GOES_HERE/.local/bin/toggle-term-transparency
 ```
 
-Note that you need to enter your user where it says to do so in the command. Or, you could past the output of this into the shortcut-making menu:
+
+Note that you need to enter your user where it says to do so in the command.
+
+Or, you could paste the **output** of this following command into the shortcut-making menu where it asks for the command:
 
 ```
 echo ~/.local/bin/toggle-term-transparency
