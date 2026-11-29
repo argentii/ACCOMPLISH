@@ -13,4 +13,4 @@ pokeget random -- hide-name | fastfetch --file-raw -
 In the pokeget command, "_random_" can be replaced with any pokemon you desire. If I specify a pokemon, its usually Gengar.
 ___
 ### Here's what it looks like on my Raspberry Pi:
-![Screenshot](../images/screenshot_of_rpi_term_on_startup.png)
+![Screenshot](./fetch_images//screenshot_of_rpi_term_on_startup.png)
